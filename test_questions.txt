@@ -1,0 +1,77 @@
+# This file contains a set of test questions to evaluate the chatbot's
+# intent classification accuracy. Use these to test how the model responds
+# to questions it hasn't seen in the training data.
+
+# --- Membership & Account ---
+am i old enough to sign up for rebel active?
+can my wife and I have one account?
+what's the deal with rebel credit?
+if i return something paid with credit, do i get my credit back?
+how fast do i get points after a purchase?
+do i get points for buying a gift voucher?
+my points are gone, did they expire?
+how long are points good for?
+i want to stop getting marketing messages
+how to change my communication settings?
+i want to cancel my rebel active membership
+how can I terminate my account?
+my points total seems off
+i have a complaint about the rewards program
+why is my membership on hold?
+my account access is blocked
+
+# --- Orders & Payments ---
+can i still cancel my recent purchase?
+my order was cancelled, why?
+how do i make my account more secure?
+can i have a second account?
+is the price in store the same as online?
+are there hidden fees for big items?
+can i buy something without making an account?
+what's guest checkout?
+why did you cancel my order?
+is there a limit on how many i can buy?
+my promo code is not working
+can i add a coupon after i've paid?
+check on order #123456
+what's the status of my delivery?
+can i use paypal?
+do you take amex?
+
+# --- Shipping & Delivery ---
+do you deliver outside australia?
+are there items that can't be shipped?
+how much is delivery to perth?
+how long does shipping take?
+my tracking number doesn't work
+where is my package?
+what's a bulky item?
+why is shipping so expensive for this treadmill?
+
+# --- Returns & Exchanges ---
+what's your return policy?
+can i bring something back if i just don't want it?
+my item arrived broken, what do i do?
+the product i bought is defective
+how do i return an online order?
+can i return an item to any store?
+how long until i get my money back?
+will my refund go back to my credit card?
+how do i return a large item like a kayak?
+do you pick up bulky returns?
+
+# --- General & Support ---
+i need to speak with a person
+what's the customer care number?
+where's the privacy policy?
+i need to see the returns policy
+where is the closest store?
+are you open on public holidays?
+i am very unhappy with the product i received
+the delivery driver was rude
+i need to talk to a human being
+get me a manager
+are you a real person or a bot?
+how do you work?
+g'day mate
+cheers bye

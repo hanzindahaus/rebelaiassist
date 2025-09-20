@@ -1,0 +1,22 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "run": {
+          "serviceId": "aichatbot-service",
+          "region": "australia-southeast2",
+          "secrets": [
+            "GEMINI_API_KEY"
+          ]
+        }
+      }
+    ]
+  }
+}

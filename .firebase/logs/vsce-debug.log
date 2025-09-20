@@ -1,0 +1,726 @@
+[debug] [2025-09-01T18:37:14.937Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2025-09-01T18:37:17.593Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-01T18:37:17.594Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-01T18:37:17.594Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-01T18:37:17.595Z] Checked if tokens are valid: false, expires at: 1756751791354
+[debug] [2025-09-01T18:37:17.595Z] Checked if tokens are valid: false, expires at: 1756751791354
+[debug] [2025-09-01T18:37:17.595Z] > refreshing access token with scopes: []
+[debug] [2025-09-01T18:37:17.596Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-01T18:37:17.596Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-01T18:37:17.600Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 2.11.2) on port 50001
+[debug] [2025-09-01T18:37:18.991Z] I0902 04:37:18.966922   53656 control.go:94] [/emulator/aichatbot e8ee] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 04:37:18.966922   53656 control.go:94] [/emulator/aichatbot e8ee] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-01T18:37:18.992Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-09-01T18:37:18.992Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-09-01T18:37:18.992Z] Starting Data Connect Emulator with command {"binary":"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.11.2","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/Users/hanzmendez/aichatbot/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.11.2\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/Users/hanzmendez/aichatbot/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2025-09-01T18:37:19.242Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-01T18:37:19.243Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-01T18:37:19.254Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-01T18:37:19.254Z] Checked if tokens are valid: true, expires at: 1756755438243
+[debug] [2025-09-01T18:37:19.255Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-01T18:37:19.304Z] I0902 04:37:19.271588   53658 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 04:37:19.271588   53658 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2025-09-01T18:37:19.398Z] I0902 04:37:19.397813   53658 control.go:94] [/emulator/aichatbot faea] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 04:37:19.397813   53658 control.go:94] [/emulator/aichatbot faea] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-01T18:37:19.479Z] I0902 04:37:19.477030   53658 codegen.go:82] [connector "example" javascriptSdk] Generating sources into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 04:37:19.477030   53658 codegen.go:82] [connector \"example\" javascriptSdk] Generating sources into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\n"}}
+[debug] [2025-09-01T18:37:19.495Z] I0902 04:37:19.494629   53658 collector.go:107] schema extensions wrote into "/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema"
+Generated sources: prelude.gql [73251B] main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29104B] main/query.gql [7567B] main/mutation.gql [20380B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 04:37:19.494629   53658 collector.go:107] schema extensions wrote into \"/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema\"\nGenerated sources: prelude.gql [73251B] main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29104B] main/query.gql [7567B] main/mutation.gql [20380B] \n"}}
+[debug] [2025-09-01T18:37:19.497Z] I0902 04:37:19.496007   53658 collector.go:107] connector "example" javascriptSdk wrote into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+Generated sources: react/README.md [26998B] esm/index.esm.js [1705B] index.cjs.js [2002B] react/index.d.ts [1981B] react/esm/package.json [17B] react/index.cjs.js [1693B] react/esm/index.esm.js [1594B] index.d.ts [3735B] esm/package.json [17B] package.json [852B] README.md [19839B] react/package.json [460B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 04:37:19.496007   53658 collector.go:107] connector \"example\" javascriptSdk wrote into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\nGenerated sources: react/README.md [26998B] esm/index.esm.js [1705B] index.cjs.js [2002B] react/index.d.ts [1981B] react/esm/package.json [17B] react/index.cjs.js [1693B] react/esm/index.esm.js [1594B] index.d.ts [3735B] esm/package.json [17B] package.json [852B] README.md [19839B] react/package.json [460B] \n"}}
+[debug] [2025-09-01T18:37:19.500Z] I0902 04:37:19.499107   53658 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I0902 04:37:19.499300   53658 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 04:37:19.499107   53658 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation\nI0902 04:37:19.499300   53658 load.go:109] Finished reloading\n"}}
+[debug] [2025-09-01T18:37:19.510Z] I0902 04:37:19.507959   53658 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 04:37:19.507959   53658 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2025-09-01T18:37:19.795Z] I0902 04:37:19.794557   53658 engine.go:171] [/emulator/aichatbot faea] ExecuteGraphqlRead IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 04:37:19.794557   53658 engine.go:171] [/emulator/aichatbot faea] ExecuteGraphqlRead IntrospectionQuery: succeeded. \n"}}
+[debug] [2025-09-01T18:37:20.295Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-01T18:37:20.295Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2025-09-02T00:40:51.393Z] [Firebase Plugin] Value of process.env.MONOSPACE_ENV: undefined
+[debug] [2025-09-02T00:40:51.394Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-02T00:40:51.396Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-02T00:40:51.396Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-02T00:40:51.396Z] Checked if tokens are valid: false, expires at: 1756755438243
+[debug] [2025-09-02T00:40:51.396Z] Checked if tokens are valid: false, expires at: 1756755438243
+[debug] [2025-09-02T00:40:51.396Z] > refreshing access token with scopes: []
+[debug] [2025-09-02T00:40:51.397Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-02T00:40:51.398Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-02T00:40:51.403Z] [Firebase Plugin] Value of process.env.MONOSPACE_ENV: undefined
+[debug] [2025-09-02T00:40:51.403Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-02T00:40:51.404Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-02T00:40:51.404Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-02T00:40:51.404Z] Checked if tokens are valid: false, expires at: 1756755438243
+[debug] [2025-09-02T00:40:51.404Z] Checked if tokens are valid: false, expires at: 1756755438243
+[debug] [2025-09-02T00:40:51.404Z] > refreshing access token with scopes: []
+[debug] [2025-09-02T00:40:51.404Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-02T00:40:51.404Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-02T00:40:51.703Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-02T00:40:51.703Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-02T00:40:51.724Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-02T00:40:51.725Z] Checked if tokens are valid: true, expires at: 1756777250703
+[debug] [2025-09-02T00:40:51.727Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-02T00:40:51.738Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-02T00:40:51.738Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-02T00:40:51.750Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-02T00:40:51.751Z] Checked if tokens are valid: true, expires at: 1756777250738
+[debug] [2025-09-02T00:40:51.751Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-02T00:40:52.582Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-02T00:40:52.582Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2025-09-02T00:40:52.583Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-02T00:40:52.584Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2025-09-02T00:41:32.463Z] [Firebase Plugin] Received emulators started notification. Running detection.
+[debug] [2025-09-02T00:41:32.465Z] >>> [apiv2][query] GET http://127.0.0.1:4400/emulators [none]
+[debug] [2025-09-02T00:41:32.484Z] <<< [apiv2][status] GET http://127.0.0.1:4400/emulators 200
+[debug] [2025-09-02T00:41:32.485Z] <<< [apiv2][body] GET http://127.0.0.1:4400/emulators {"hub":{"listen":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"name":"hub","host":"127.0.0.1","port":4400},"logging":{"listen":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"name":"logging","host":"127.0.0.1","port":4500},"dataconnect":{"listen":[{"address":"127.0.0.1","family":"IPv4","port":9399},{"address":"::1","family":"IPv6","port":9399}],"name":"dataconnect","host":"127.0.0.1","port":9399,"pid":57185,"timeout":10000}}
+[debug] [2025-09-02T00:41:32.786Z] I0902 10:41:32.771862   53658 engine.go:171] [/emulator/aichatbot faea] ExecuteGraphqlRead IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 10:41:32.771862   53658 engine.go:171] [/emulator/aichatbot faea] ExecuteGraphqlRead IntrospectionQuery: succeeded. \n"}}
+[info] [Firebase Plugin] Stopping Data Connect toolkit
+[warn] ⚠  Data Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2025-09-02T00:49:23.877Z] [Firebase Plugin] Received emulators shutdown notification.
+[debug] [2025-09-02T00:49:42.545Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2025-09-02T00:49:43.211Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-02T00:49:43.211Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-02T00:49:43.211Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-02T00:49:43.213Z] Checked if tokens are valid: true, expires at: 1756777250738
+[debug] [2025-09-02T00:49:43.213Z] Checked if tokens are valid: true, expires at: 1756777250738
+[debug] [2025-09-02T00:49:43.213Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-02T00:49:43.214Z] Checked if tokens are valid: true, expires at: 1756777250738
+[debug] [2025-09-02T00:49:43.215Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-02T00:49:43.219Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 2.11.2) on port 50001
+[info] i  dataconnect: downloading dataconnect-emulator-2.11.2... {"metadata":{"emulator":{"name":"dataconnect"},"message":"downloading dataconnect-emulator-2.11.2..."}}
+[debug] [2025-09-02T00:49:43.498Z] >>> [apiv2][query] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-macos-v2.11.2 
+[debug] [2025-09-02T00:49:44.063Z] <<< [apiv2][status] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-macos-v2.11.2 200
+[debug] [2025-09-02T00:49:44.063Z] <<< [apiv2][body] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-macos-v2.11.2 [stream]
+[debug] [2025-09-02T00:49:44.363Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-02T00:49:44.363Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] i  dataconnect: Removing outdated emulator files: dataconnect-emulator-2.12.0 {"metadata":{"emulator":{"name":"dataconnect"},"message":"Removing outdated emulator files: dataconnect-emulator-2.12.0"}}
+[debug] [2025-09-02T00:49:48.167Z] I0902 10:49:48.139639   58930 control.go:94] [/emulator/aichatbot 4b11] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 10:49:48.139639   58930 control.go:94] [/emulator/aichatbot 4b11] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-02T00:49:48.168Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-09-02T00:49:48.168Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-09-02T00:49:48.168Z] Starting Data Connect Emulator with command {"binary":"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.11.2","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/Users/hanzmendez/aichatbot/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.11.2\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/Users/hanzmendez/aichatbot/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2025-09-02T00:49:48.410Z] I0902 10:49:48.409088   58932 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 10:49:48.409088   58932 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2025-09-02T00:49:48.535Z] I0902 10:49:48.535296   58932 control.go:94] [/emulator/aichatbot 8922] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 10:49:48.535296   58932 control.go:94] [/emulator/aichatbot 8922] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-02T00:49:48.601Z] I0902 10:49:48.600885   58932 codegen.go:82] [connector "example" javascriptSdk] Generating sources into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 10:49:48.600885   58932 codegen.go:82] [connector \"example\" javascriptSdk] Generating sources into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\n"}}
+[debug] [2025-09-02T00:49:48.619Z] I0902 10:49:48.619508   58932 collector.go:107] schema extensions wrote into "/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema"
+Generated sources: prelude.gql [73251B] main/mutation.gql [20380B] main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29104B] main/query.gql [7567B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 10:49:48.619508   58932 collector.go:107] schema extensions wrote into \"/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema\"\nGenerated sources: prelude.gql [73251B] main/mutation.gql [20380B] main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29104B] main/query.gql [7567B] \n"}}
+[debug] [2025-09-02T00:49:48.620Z] I0902 10:49:48.620719   58932 collector.go:107] connector "example" javascriptSdk wrote into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+Generated sources: esm/package.json [17B] index.cjs.js [2002B] package.json [852B] README.md [19839B] react/index.d.ts [1981B] react/index.cjs.js [1693B] react/README.md [26998B] esm/index.esm.js [1705B] react/package.json [460B] react/esm/package.json [17B] react/esm/index.esm.js [1594B] index.d.ts [3735B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 10:49:48.620719   58932 collector.go:107] connector \"example\" javascriptSdk wrote into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\nGenerated sources: esm/package.json [17B] index.cjs.js [2002B] package.json [852B] README.md [19839B] react/index.d.ts [1981B] react/index.cjs.js [1693B] react/README.md [26998B] esm/index.esm.js [1705B] react/package.json [460B] react/esm/package.json [17B] react/esm/index.esm.js [1594B] index.d.ts [3735B] \n"}}
+[debug] [2025-09-02T00:49:48.622Z] I0902 10:49:48.622047   58932 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 10:49:48.622047   58932 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation\n"}}
+[debug] [2025-09-02T00:49:48.622Z] I0902 10:49:48.622206   58932 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 10:49:48.622206   58932 load.go:109] Finished reloading\n"}}
+[debug] [2025-09-02T00:49:48.629Z] I0902 10:49:48.628896   58932 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 10:49:48.628896   58932 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2025-09-02T00:49:48.939Z] I0902 10:49:48.938305   58932 engine.go:171] [/emulator/aichatbot 8922] ExecuteGraphqlRead IntrospectionQuery: succeeded. 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 10:49:48.938305   58932 engine.go:171] [/emulator/aichatbot 8922] ExecuteGraphqlRead IntrospectionQuery: succeeded. \n"}}
+[debug] [2025-09-02T02:42:30.300Z] [Firebase Plugin] Value of process.env.MONOSPACE_ENV: undefined
+[debug] [2025-09-02T02:42:30.301Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-02T02:42:30.303Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-02T02:42:30.303Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-02T02:42:30.304Z] Checked if tokens are valid: false, expires at: 1756777250738
+[debug] [2025-09-02T02:42:30.304Z] Checked if tokens are valid: false, expires at: 1756777250738
+[debug] [2025-09-02T02:42:30.304Z] > refreshing access token with scopes: []
+[debug] [2025-09-02T02:42:30.306Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-02T02:42:30.306Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-02T02:42:30.310Z] [Firebase Plugin] Value of process.env.MONOSPACE_ENV: undefined
+[debug] [2025-09-02T02:42:30.310Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-02T02:42:30.310Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-02T02:42:30.310Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-02T02:42:30.310Z] Checked if tokens are valid: false, expires at: 1756777250738
+[debug] [2025-09-02T02:42:30.311Z] Checked if tokens are valid: false, expires at: 1756777250738
+[debug] [2025-09-02T02:42:30.311Z] > refreshing access token with scopes: []
+[debug] [2025-09-02T02:42:30.311Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-02T02:42:30.311Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-02T02:42:30.623Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-02T02:42:30.624Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-02T02:42:30.643Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-02T02:42:30.644Z] Checked if tokens are valid: true, expires at: 1756784549624
+[debug] [2025-09-02T02:42:30.646Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-02T02:42:30.672Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-02T02:42:30.672Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-02T02:42:30.683Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-02T02:42:30.684Z] Checked if tokens are valid: true, expires at: 1756784549672
+[debug] [2025-09-02T02:42:30.684Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-02T02:42:31.491Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-02T02:42:31.491Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2025-09-02T02:42:31.694Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-02T02:42:31.694Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] [Firebase Plugin] Stopping Data Connect toolkit
+[warn] ⚠  Data Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2025-09-02T12:25:28.683Z] [Firebase Plugin] Activating Firebase extension.
+[info] [Firebase Plugin] Checked firebase-tools, is up to date!
+[debug] [2025-09-02T12:25:30.898Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-02T12:25:30.899Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-02T12:25:30.899Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-02T12:25:30.901Z] Checked if tokens are valid: false, expires at: 1756784549672
+[debug] [2025-09-02T12:25:30.901Z] Checked if tokens are valid: false, expires at: 1756784549672
+[debug] [2025-09-02T12:25:30.901Z] > refreshing access token with scopes: []
+[debug] [2025-09-02T12:25:30.902Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-02T12:25:30.903Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-02T12:25:30.907Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[debug] [2025-09-02T12:25:31.323Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"glob"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0/run" in "firebase.json" has unknown property: {"additionalProperty":"secrets"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"regex"}
+[debug] [2025-09-02T12:25:31.324Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-02T12:25:31.324Z] Field "/hosting/rewrites/0" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[debug] [2025-09-02T12:25:31.325Z] Field "/hosting" in "firebase.json" is possibly invalid: must be array
+[debug] [2025-09-02T12:25:31.325Z] Field "/hosting" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 2.11.2) on port 50001
+[debug] [2025-09-02T12:25:32.855Z] I0902 22:25:32.816654   72712 control.go:94] [/emulator/aichatbot d394] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 22:25:32.816654   72712 control.go:94] [/emulator/aichatbot d394] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-02T12:25:32.856Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-09-02T12:25:32.856Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-09-02T12:25:32.856Z] Starting Data Connect Emulator with command {"binary":"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.11.2","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/Users/hanzmendez/aichatbot/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.11.2\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/Users/hanzmendez/aichatbot/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2025-09-02T12:25:32.905Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-02T12:25:32.905Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-02T12:25:32.920Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-02T12:25:32.921Z] Checked if tokens are valid: true, expires at: 1756819531906
+[debug] [2025-09-02T12:25:32.921Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-02T12:25:33.121Z] I0902 22:25:33.119754   72719 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 22:25:33.119754   72719 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2025-09-02T12:25:33.241Z] I0902 22:25:33.241589   72719 control.go:94] [/emulator/aichatbot f7c7] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 22:25:33.241589   72719 control.go:94] [/emulator/aichatbot f7c7] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-02T12:25:33.295Z] I0902 22:25:33.295207   72719 codegen.go:82] [connector "example" javascriptSdk] Generating sources into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 22:25:33.295207   72719 codegen.go:82] [connector \"example\" javascriptSdk] Generating sources into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\n"}}
+[debug] [2025-09-02T12:25:33.316Z] I0902 22:25:33.315893   72719 collector.go:107] schema extensions wrote into "/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema"
+Generated sources: prelude.gql [73251B] main/input.gql [58158B] main/relation.gql [29104B] main/query.gql [7567B] main/mutation.gql [20380B] main/implicit.gql [3462B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 22:25:33.315893   72719 collector.go:107] schema extensions wrote into \"/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema\"\nGenerated sources: prelude.gql [73251B] main/input.gql [58158B] main/relation.gql [29104B] main/query.gql [7567B] main/mutation.gql [20380B] main/implicit.gql [3462B] \n"}}
+[debug] [2025-09-02T12:25:33.318Z] I0902 22:25:33.318007   72719 collector.go:107] connector "example" javascriptSdk wrote into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+Generated sources: react/README.md [26998B] index.d.ts [3735B] esm/index.esm.js [1705B] esm/package.json [17B] index.cjs.js [2002B] README.md [19839B] package.json [852B] react/index.d.ts [1981B] react/package.json [460B] react/esm/package.json [17B] react/index.cjs.js [1693B] react/esm/index.esm.js [1594B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 22:25:33.318007   72719 collector.go:107] connector \"example\" javascriptSdk wrote into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\nGenerated sources: react/README.md [26998B] index.d.ts [3735B] esm/index.esm.js [1705B] esm/package.json [17B] index.cjs.js [2002B] README.md [19839B] package.json [852B] react/index.d.ts [1981B] react/package.json [460B] react/esm/package.json [17B] react/index.cjs.js [1693B] react/esm/index.esm.js [1594B] \n"}}
+[debug] [2025-09-02T12:25:33.322Z] I0902 22:25:33.321947   72719 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 22:25:33.321947   72719 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation\n"}}
+[debug] [2025-09-02T12:25:33.322Z] I0902 22:25:33.322185   72719 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 22:25:33.322185   72719 load.go:109] Finished reloading\n"}}
+[debug] [2025-09-02T12:25:33.333Z] I0902 22:25:33.333316   72719 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0902 22:25:33.333316   72719 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[error] [Firebase Plugin] error:  {}
+[debug] [2025-09-02T12:25:33.758Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-02T12:25:33.758Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] [Firebase Plugin] Stopping Data Connect toolkit
+[warn] ⚠  Data Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2025-09-03T14:21:22.505Z] [Firebase Plugin] Activating Firebase extension.
+[info] [Firebase Plugin] Checked firebase-tools, is up to date!
+[debug] [2025-09-03T14:21:24.835Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-03T14:21:24.836Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-03T14:21:24.836Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-03T14:21:24.838Z] Checked if tokens are valid: false, expires at: 1756819531906
+[debug] [2025-09-03T14:21:24.838Z] Checked if tokens are valid: false, expires at: 1756819531906
+[debug] [2025-09-03T14:21:24.839Z] > refreshing access token with scopes: []
+[debug] [2025-09-03T14:21:24.840Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-03T14:21:24.840Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-03T14:21:24.845Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"glob"}
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0/run" in "firebase.json" has unknown property: {"additionalProperty":"secrets"}
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-03T14:21:25.261Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-03T14:21:25.262Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-03T14:21:25.262Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"regex"}
+[debug] [2025-09-03T14:21:25.262Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-03T14:21:25.262Z] Field "/hosting/rewrites/0" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[debug] [2025-09-03T14:21:25.262Z] Field "/hosting" in "firebase.json" is possibly invalid: must be array
+[debug] [2025-09-03T14:21:25.262Z] Field "/hosting" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 2.11.2) on port 50001
+[debug] [2025-09-03T14:21:26.658Z] I0904 00:21:26.626989   87271 control.go:94] [/emulator/aichatbot cfbe] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0904 00:21:26.626989   87271 control.go:94] [/emulator/aichatbot cfbe] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-03T14:21:26.659Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-09-03T14:21:26.659Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-09-03T14:21:26.659Z] Starting Data Connect Emulator with command {"binary":"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.11.2","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/Users/hanzmendez/aichatbot/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.11.2\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/Users/hanzmendez/aichatbot/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2025-09-03T14:21:26.715Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-03T14:21:26.715Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-03T14:21:26.730Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-03T14:21:26.730Z] Checked if tokens are valid: true, expires at: 1756912885716
+[debug] [2025-09-03T14:21:26.731Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-03T14:21:26.925Z] I0904 00:21:26.923662   87272 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0904 00:21:26.923662   87272 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2025-09-03T14:21:27.037Z] I0904 00:21:27.037726   87272 control.go:94] [/emulator/aichatbot 1131] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0904 00:21:27.037726   87272 control.go:94] [/emulator/aichatbot 1131] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-03T14:21:27.090Z] I0904 00:21:27.089658   87272 codegen.go:82] [connector "example" javascriptSdk] Generating sources into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0904 00:21:27.089658   87272 codegen.go:82] [connector \"example\" javascriptSdk] Generating sources into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\n"}}
+[debug] [2025-09-03T14:21:27.112Z] I0904 00:21:27.111757   87272 collector.go:107] schema extensions wrote into "/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema"
+Generated sources: prelude.gql [73251B] main/query.gql [7567B] main/mutation.gql [20380B] main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29104B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0904 00:21:27.111757   87272 collector.go:107] schema extensions wrote into \"/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema\"\nGenerated sources: prelude.gql [73251B] main/query.gql [7567B] main/mutation.gql [20380B] main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29104B] \n"}}
+[debug] [2025-09-03T14:21:27.113Z] I0904 00:21:27.113532   87272 collector.go:107] connector "example" javascriptSdk wrote into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+Generated sources: package.json [852B] react/index.d.ts [1981B] react/esm/package.json [17B] react/README.md [26998B] index.d.ts [3735B] esm/index.esm.js [1705B] esm/package.json [17B] README.md [19839B] react/package.json [460B] react/index.cjs.js [1693B] react/esm/index.esm.js [1594B] index.cjs.js [2002B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0904 00:21:27.113532   87272 collector.go:107] connector \"example\" javascriptSdk wrote into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\nGenerated sources: package.json [852B] react/index.d.ts [1981B] react/esm/package.json [17B] react/README.md [26998B] index.d.ts [3735B] esm/index.esm.js [1705B] esm/package.json [17B] README.md [19839B] react/package.json [460B] react/index.cjs.js [1693B] react/esm/index.esm.js [1594B] index.cjs.js [2002B] \n"}}
+[debug] [2025-09-03T14:21:27.116Z] I0904 00:21:27.116244   87272 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0904 00:21:27.116244   87272 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation\n"}}
+[debug] [2025-09-03T14:21:27.116Z] I0904 00:21:27.116431   87272 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0904 00:21:27.116431   87272 load.go:109] Finished reloading\n"}}
+[debug] [2025-09-03T14:21:27.125Z] I0904 00:21:27.124590   87272 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0904 00:21:27.124590   87272 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[error] [Firebase Plugin] error:  {}
+[debug] [2025-09-03T14:21:27.577Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-03T14:21:27.577Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] [Firebase Plugin] Stopping Data Connect toolkit
+[warn] ⚠  Data Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2025-09-09T06:33:36.972Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2025-09-09T06:33:40.123Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-09T06:33:40.124Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-09T06:33:40.124Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-09T06:33:40.126Z] Checked if tokens are valid: false, expires at: 1756912885716
+[debug] [2025-09-09T06:33:40.127Z] Checked if tokens are valid: false, expires at: 1756912885716
+[debug] [2025-09-09T06:33:40.127Z] > refreshing access token with scopes: []
+[debug] [2025-09-09T06:33:40.128Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-09T06:33:40.128Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-09T06:33:40.132Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"glob"}
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0/run" in "firebase.json" has unknown property: {"additionalProperty":"secrets"}
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-09T06:33:40.514Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-09T06:33:40.515Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-09T06:33:40.515Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"regex"}
+[debug] [2025-09-09T06:33:40.515Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-09T06:33:40.515Z] Field "/hosting/rewrites/0" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[debug] [2025-09-09T06:33:40.515Z] Field "/hosting" in "firebase.json" is possibly invalid: must be array
+[debug] [2025-09-09T06:33:40.515Z] Field "/hosting" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 2.11.2) on port 50001
+[debug] [2025-09-09T06:33:42.146Z] I0909 16:33:42.114200   28031 control.go:94] [/emulator/aichatbot 8b6e] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0909 16:33:42.114200   28031 control.go:94] [/emulator/aichatbot 8b6e] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-09T06:33:42.147Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-09-09T06:33:42.147Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-09-09T06:33:42.148Z] Starting Data Connect Emulator with command {"binary":"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.11.2","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/Users/hanzmendez/aichatbot/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.11.2\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/Users/hanzmendez/aichatbot/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2025-09-09T06:33:42.170Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-09T06:33:42.170Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-09T06:33:42.192Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-09T06:33:42.193Z] Checked if tokens are valid: true, expires at: 1757403221171
+[debug] [2025-09-09T06:33:42.193Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-09T06:33:42.384Z] I0909 16:33:42.382853   28032 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0909 16:33:42.382853   28032 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2025-09-09T06:33:42.499Z] I0909 16:33:42.499018   28032 control.go:94] [/emulator/aichatbot eb31] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0909 16:33:42.499018   28032 control.go:94] [/emulator/aichatbot eb31] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-09T06:33:42.549Z] I0909 16:33:42.549147   28032 codegen.go:82] [connector "example" javascriptSdk] Generating sources into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0909 16:33:42.549147   28032 codegen.go:82] [connector \"example\" javascriptSdk] Generating sources into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\n"}}
+[debug] [2025-09-09T06:33:42.566Z] I0909 16:33:42.566822   28032 collector.go:107] schema extensions wrote into "/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema"
+Generated sources: main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29104B] main/query.gql [7567B] main/mutation.gql [20380B] prelude.gql [73251B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0909 16:33:42.566822   28032 collector.go:107] schema extensions wrote into \"/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema\"\nGenerated sources: main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29104B] main/query.gql [7567B] main/mutation.gql [20380B] prelude.gql [73251B] \n"}}
+[debug] [2025-09-09T06:33:42.568Z] I0909 16:33:42.568510   28032 collector.go:107] connector "example" javascriptSdk wrote into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+Generated sources: index.d.ts [3735B] index.cjs.js [2002B] package.json [852B] README.md [19839B] react/index.d.ts [1981B] react/package.json [460B] react/esm/package.json [17B] react/README.md [26998B] esm/index.esm.js [1705B] esm/package.json [17B] react/index.cjs.js [1693B] react/esm/index.esm.js [1594B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0909 16:33:42.568510   28032 collector.go:107] connector \"example\" javascriptSdk wrote into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\nGenerated sources: index.d.ts [3735B] index.cjs.js [2002B] package.json [852B] README.md [19839B] react/index.d.ts [1981B] react/package.json [460B] react/esm/package.json [17B] react/README.md [26998B] esm/index.esm.js [1705B] esm/package.json [17B] react/index.cjs.js [1693B] react/esm/index.esm.js [1594B] \n"}}
+[debug] [2025-09-09T06:33:42.571Z] I0909 16:33:42.570922   28032 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0909 16:33:42.570922   28032 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation\n"}}
+[debug] [2025-09-09T06:33:42.571Z] I0909 16:33:42.571097   28032 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0909 16:33:42.571097   28032 load.go:109] Finished reloading\n"}}
+[debug] [2025-09-09T06:33:42.580Z] I0909 16:33:42.578560   28032 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0909 16:33:42.578560   28032 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[error] [Firebase Plugin] error:  {}
+[debug] [2025-09-09T06:33:43.807Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-09T06:33:43.808Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] [Firebase Plugin] Stopping Data Connect toolkit
+[warn] ⚠  Data Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2025-09-15T11:33:47.805Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2025-09-15T11:33:52.061Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-15T11:33:52.062Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-15T11:33:52.063Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-15T11:33:52.066Z] Checked if tokens are valid: false, expires at: 1757403221171
+[debug] [2025-09-15T11:33:52.066Z] Checked if tokens are valid: false, expires at: 1757403221171
+[debug] [2025-09-15T11:33:52.066Z] > refreshing access token with scopes: []
+[debug] [2025-09-15T11:33:52.068Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-15T11:33:52.068Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T11:33:52.075Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[debug] [2025-09-15T11:33:52.428Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"glob"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0/run" in "firebase.json" has unknown property: {"additionalProperty":"secrets"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"regex"}
+[debug] [2025-09-15T11:33:52.429Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-15T11:33:52.430Z] Field "/hosting/rewrites/0" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[debug] [2025-09-15T11:33:52.430Z] Field "/hosting" in "firebase.json" is possibly invalid: must be array
+[debug] [2025-09-15T11:33:52.430Z] Field "/hosting" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 2.12.0) on port 50001
+[info] i  dataconnect: downloading dataconnect-emulator-2.12.0... {"metadata":{"emulator":{"name":"dataconnect"},"message":"downloading dataconnect-emulator-2.12.0..."}}
+[debug] [2025-09-15T11:33:52.434Z] >>> [apiv2][query] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-macos-v2.12.0 
+[debug] [2025-09-15T11:33:52.600Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-15T11:33:52.601Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T11:33:52.617Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-15T11:33:52.618Z] Checked if tokens are valid: true, expires at: 1757939631601
+[debug] [2025-09-15T11:33:52.618Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-15T11:33:52.971Z] <<< [apiv2][status] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-macos-v2.12.0 200
+[debug] [2025-09-15T11:33:52.971Z] <<< [apiv2][body] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-macos-v2.12.0 [stream]
+[debug] [2025-09-15T11:33:54.125Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-15T11:33:54.125Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] i  dataconnect: Removing outdated emulator files: dataconnect-emulator-2.11.2 {"metadata":{"emulator":{"name":"dataconnect"},"message":"Removing outdated emulator files: dataconnect-emulator-2.11.2"}}
+[debug] [2025-09-15T11:33:57.769Z] I0915 21:33:57.707109   17529 control.go:94] [/emulator/aichatbot 43cb] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0915 21:33:57.707109   17529 control.go:94] [/emulator/aichatbot 43cb] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-15T11:33:57.770Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-09-15T11:33:57.770Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-09-15T11:33:57.770Z] Starting Data Connect Emulator with command {"binary":"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.12.0","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/Users/hanzmendez/aichatbot/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.12.0\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/Users/hanzmendez/aichatbot/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2025-09-15T11:33:58.011Z] I0915 21:33:58.009871   17532 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0915 21:33:58.009871   17532 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2025-09-15T11:33:58.122Z] I0915 21:33:58.121894   17532 control.go:94] [/emulator/aichatbot e6ec] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0915 21:33:58.121894   17532 control.go:94] [/emulator/aichatbot e6ec] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-15T11:33:58.171Z] I0915 21:33:58.170981   17532 codegen.go:82] [connector "example" javascriptSdk] Generating sources into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0915 21:33:58.170981   17532 codegen.go:82] [connector \"example\" javascriptSdk] Generating sources into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\n"}}
+[debug] [2025-09-15T11:33:58.188Z] I0915 21:33:58.188628   17532 collector.go:107] schema extensions wrote into "/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema"
+Generated sources: main/mutation.gql [20380B] main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29104B] main/query.gql [7567B] prelude.gql [73251B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0915 21:33:58.188628   17532 collector.go:107] schema extensions wrote into \"/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema\"\nGenerated sources: main/mutation.gql [20380B] main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29104B] main/query.gql [7567B] prelude.gql [73251B] \n"}}
+[debug] [2025-09-15T11:33:58.189Z] I0915 21:33:58.189831   17532 collector.go:107] connector "example" javascriptSdk wrote into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+Generated sources: react/esm/package.json [17B] react/index.cjs.js [1693B] react/esm/index.esm.js [1594B] react/README.md [26998B] esm/package.json [17B] index.cjs.js [2002B] package.json [863B] README.md [19839B] react/index.d.ts [1981B] index.d.ts [3735B] esm/index.esm.js [1705B] react/package.json [460B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0915 21:33:58.189831   17532 collector.go:107] connector \"example\" javascriptSdk wrote into \"/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated\"\nGenerated sources: react/esm/package.json [17B] react/index.cjs.js [1693B] react/esm/index.esm.js [1594B] react/README.md [26998B] esm/package.json [17B] index.cjs.js [2002B] package.json [863B] README.md [19839B] react/index.d.ts [1981B] index.d.ts [3735B] esm/index.esm.js [1705B] react/package.json [460B] \n"}}
+[debug] [2025-09-15T11:33:58.192Z] I0915 21:33:58.192037   17532 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0915 21:33:58.192037   17532 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation\n"}}
+[debug] [2025-09-15T11:33:58.192Z] I0915 21:33:58.192154   17532 load.go:109] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0915 21:33:58.192154   17532 load.go:109] Finished reloading\n"}}
+[debug] [2025-09-15T11:33:58.202Z] I0915 21:33:58.201769   17532 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0915 21:33:58.201769   17532 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[error] [Firebase Plugin] error:  {}
+[info] [Firebase Plugin] Stopping Data Connect toolkit
+[warn] ⚠  Data Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2025-09-17T23:33:13.981Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2025-09-17T23:33:17.930Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-17T23:33:17.931Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-17T23:33:17.931Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-17T23:33:17.933Z] Checked if tokens are valid: false, expires at: 1757939631601
+[debug] [2025-09-17T23:33:17.933Z] Checked if tokens are valid: false, expires at: 1757939631601
+[debug] [2025-09-17T23:33:17.933Z] > refreshing access token with scopes: []
+[debug] [2025-09-17T23:33:17.934Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-17T23:33:17.934Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T23:33:17.938Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[debug] [2025-09-17T23:33:19.922Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-17T23:33:19.922Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-17T23:33:19.922Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-17T23:33:19.922Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"glob"}
+[debug] [2025-09-17T23:33:19.922Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-17T23:33:19.923Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-17T23:33:19.923Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-17T23:33:19.923Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-17T23:33:19.923Z] Object "/hosting/rewrites/0/run" in "firebase.json" has unknown property: {"additionalProperty":"secrets"}
+[debug] [2025-09-17T23:33:19.923Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-17T23:33:19.923Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-17T23:33:19.923Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-17T23:33:19.923Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-17T23:33:19.923Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"regex"}
+[debug] [2025-09-17T23:33:19.923Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-17T23:33:19.923Z] Field "/hosting/rewrites/0" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[debug] [2025-09-17T23:33:19.923Z] Field "/hosting" in "firebase.json" is possibly invalid: must be array
+[debug] [2025-09-17T23:33:19.923Z] Field "/hosting" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 2.13.0) on port 50001
+[info] i  dataconnect: downloading dataconnect-emulator-2.13.0... {"metadata":{"emulator":{"name":"dataconnect"},"message":"downloading dataconnect-emulator-2.13.0..."}}
+[debug] [2025-09-17T23:33:19.926Z] >>> [apiv2][query] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-macos-v2.13.0 
+[debug] [2025-09-17T23:33:20.474Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-17T23:33:20.474Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-17T23:33:20.491Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-17T23:33:20.491Z] Checked if tokens are valid: true, expires at: 1758155599474
+[debug] [2025-09-17T23:33:20.492Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-17T23:33:20.969Z] <<< [apiv2][status] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-macos-v2.13.0 200
+[debug] [2025-09-17T23:33:20.969Z] <<< [apiv2][body] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-macos-v2.13.0 [stream]
+[debug] [2025-09-17T23:33:21.488Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-17T23:33:21.488Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] i  dataconnect: Removing outdated emulator files: dataconnect-emulator-2.12.0 {"metadata":{"emulator":{"name":"dataconnect"},"message":"Removing outdated emulator files: dataconnect-emulator-2.12.0"}}
+[debug] [2025-09-17T23:33:28.287Z] W0918 09:33:28.282064    4678 control.go:68] [/emulator/aichatbot 1466] connector "example" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+sources: example/queries.gql [696B] 
+I0918 09:33:28.283825    4678 control.go:94] [/emulator/aichatbot 1466] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W0918 09:33:28.282064    4678 control.go:68] [/emulator/aichatbot 1466] connector \"example\" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nsources: example/queries.gql [696B] \nI0918 09:33:28.283825    4678 control.go:94] [/emulator/aichatbot 1466] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-17T23:33:28.288Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-09-17T23:33:28.288Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-09-17T23:33:28.288Z] Starting Data Connect Emulator with command {"binary":"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.13.0","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/Users/hanzmendez/aichatbot/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.13.0\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/Users/hanzmendez/aichatbot/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2025-09-17T23:33:28.464Z] I0918 09:33:28.463303    4681 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0918 09:33:28.463303    4681 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2025-09-17T23:33:28.555Z] W0918 09:33:28.555050    4681 control.go:68] [/emulator/aichatbot 4407] connector "example" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W0918 09:33:28.555050    4681 control.go:68] [/emulator/aichatbot 4407] connector \"example\" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nsources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-17T23:33:28.555Z] I0918 09:33:28.555396    4681 control.go:94] [/emulator/aichatbot 4407] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0918 09:33:28.555396    4681 control.go:94] [/emulator/aichatbot 4407] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-17T23:33:28.557Z] E0918 09:33:28.557777    4681 load.go:73] Could not load sources: 
+Errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+Warnings: schema/schema.gql:46:6: MISSING_JOIN_TABLE_KEY: On MovieListEntry: This table looks like a join table, but it is missing the composite primary key definition.
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"E0918 09:33:28.557777    4681 load.go:73] Could not load sources: \nErrors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nWarnings: schema/schema.gql:46:6: MISSING_JOIN_TABLE_KEY: On MovieListEntry: This table looks like a join table, but it is missing the composite primary key definition.\n"}}
+[debug] [2025-09-17T23:33:28.559Z] I0918 09:33:28.559361    4681 collector.go:107] schema extensions wrote into "/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema"
+Generated sources: main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29110B] main/query.gql [7567B] main/mutation.gql [20380B] prelude.gql [73251B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0918 09:33:28.559361    4681 collector.go:107] schema extensions wrote into \"/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema\"\nGenerated sources: main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29110B] main/query.gql [7567B] main/mutation.gql [20380B] prelude.gql [73251B] \n"}}
+[debug] [2025-09-17T23:33:28.559Z] I0918 09:33:28.559512    4681 load.go:74] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0918 09:33:28.559512    4681 load.go:74] Finished reloading\n"}}
+[debug] [2025-09-17T23:33:28.569Z] I0918 09:33:28.568837    4681 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0918 09:33:28.568837    4681 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[error] [Firebase Plugin] error:  {}
+[info] [Firebase Plugin] Stopping Data Connect toolkit
+[warn] ⚠  Data Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2025-09-18T05:48:31.470Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2025-09-18T05:48:36.478Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-18T05:48:36.479Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-18T05:48:36.479Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-18T05:48:36.481Z] Checked if tokens are valid: false, expires at: 1758155599474
+[debug] [2025-09-18T05:48:36.481Z] Checked if tokens are valid: false, expires at: 1758155599474
+[debug] [2025-09-18T05:48:36.481Z] > refreshing access token with scopes: []
+[debug] [2025-09-18T05:48:36.482Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-18T05:48:36.482Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-18T05:48:36.489Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[debug] [2025-09-18T05:48:39.157Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-18T05:48:39.157Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-18T05:48:39.157Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-18T05:48:39.157Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"glob"}
+[debug] [2025-09-18T05:48:39.157Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-18T05:48:39.157Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-18T05:48:39.157Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-18T05:48:39.157Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-18T05:48:39.158Z] Object "/hosting/rewrites/0/run" in "firebase.json" has unknown property: {"additionalProperty":"secrets"}
+[debug] [2025-09-18T05:48:39.158Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-18T05:48:39.158Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-18T05:48:39.158Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-18T05:48:39.158Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-18T05:48:39.158Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"regex"}
+[debug] [2025-09-18T05:48:39.158Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-18T05:48:39.158Z] Field "/hosting/rewrites/0" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[debug] [2025-09-18T05:48:39.158Z] Field "/hosting" in "firebase.json" is possibly invalid: must be array
+[debug] [2025-09-18T05:48:39.158Z] Field "/hosting" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 2.13.0) on port 50001
+[debug] [2025-09-18T05:48:40.561Z] W0918 15:48:40.554006   28321 control.go:68] [/emulator/aichatbot 2a07] connector "example" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+sources: example/queries.gql [696B] 
+I0918 15:48:40.557016   28321 control.go:94] [/emulator/aichatbot 2a07] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W0918 15:48:40.554006   28321 control.go:68] [/emulator/aichatbot 2a07] connector \"example\" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nsources: example/queries.gql [696B] \nI0918 15:48:40.557016   28321 control.go:94] [/emulator/aichatbot 2a07] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-18T05:48:40.562Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-09-18T05:48:40.562Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-09-18T05:48:40.562Z] Starting Data Connect Emulator with command {"binary":"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.13.0","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/Users/hanzmendez/aichatbot/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.13.0\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/Users/hanzmendez/aichatbot/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2025-09-18T05:48:40.867Z] I0918 15:48:40.793267   28324 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0918 15:48:40.793267   28324 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2025-09-18T05:48:40.978Z] W0918 15:48:40.912183   28324 control.go:68] [/emulator/aichatbot 61b6] connector "example" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+sources: example/queries.gql [696B] 
+I0918 15:48:40.912647   28324 control.go:94] [/emulator/aichatbot 61b6] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+E0918 15:48:40.915479   28324 load.go:73] Could not load sources: 
+Errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+Warnings: schema/schema.gql:46:6: MISSING_JOIN_TABLE_KEY: On MovieListEntry: This table looks like a join table, but it is missing the composite primary key definition.
+I0918 15:48:40.919961   28324 collector.go:107] schema extensions wrote into "/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema"
+Generated sources: main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29110B] main/query.gql [7567B] main/mutation.gql [20380B] prelude.gql [73251B] 
+I0918 15:48:40.920685   28324 load.go:74] Finished reloading
+I0918 15:48:40.936440   28324 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W0918 15:48:40.912183   28324 control.go:68] [/emulator/aichatbot 61b6] connector \"example\" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nsources: example/queries.gql [696B] \nI0918 15:48:40.912647   28324 control.go:94] [/emulator/aichatbot 61b6] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \nE0918 15:48:40.915479   28324 load.go:73] Could not load sources: \nErrors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nWarnings: schema/schema.gql:46:6: MISSING_JOIN_TABLE_KEY: On MovieListEntry: This table looks like a join table, but it is missing the composite primary key definition.\nI0918 15:48:40.919961   28324 collector.go:107] schema extensions wrote into \"/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema\"\nGenerated sources: main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29110B] main/query.gql [7567B] main/mutation.gql [20380B] prelude.gql [73251B] \nI0918 15:48:40.920685   28324 load.go:74] Finished reloading\nI0918 15:48:40.936440   28324 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2025-09-18T05:48:41.178Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-18T05:48:41.179Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-18T05:48:41.208Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-18T05:48:41.209Z] Checked if tokens are valid: true, expires at: 1758178120179
+[debug] [2025-09-18T05:48:41.209Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[error] [Firebase Plugin] error:  {}
+[debug] [2025-09-18T05:48:42.028Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-18T05:48:42.028Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] [Firebase Plugin] Stopping Data Connect toolkit
+[warn] ⚠  Data Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2025-09-19T05:42:18.938Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2025-09-19T05:42:22.095Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-19T05:42:22.095Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-19T05:42:22.096Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-19T05:42:22.097Z] Checked if tokens are valid: true, expires at: 1758264134278
+[debug] [2025-09-19T05:42:22.097Z] Checked if tokens are valid: true, expires at: 1758264134278
+[debug] [2025-09-19T05:42:22.097Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-19T05:42:22.098Z] Checked if tokens are valid: true, expires at: 1758264134278
+[debug] [2025-09-19T05:42:22.099Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-19T05:42:22.103Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[debug] [2025-09-19T05:42:23.917Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-19T05:42:23.917Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:42:23.917Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:42:23.917Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"glob"}
+[debug] [2025-09-19T05:42:23.917Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-19T05:42:23.917Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-19T05:42:23.917Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:42:23.917Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:42:23.918Z] Object "/hosting/rewrites/0/run" in "firebase.json" has unknown property: {"additionalProperty":"secrets"}
+[debug] [2025-09-19T05:42:23.918Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-19T05:42:23.918Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-19T05:42:23.918Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:42:23.918Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:42:23.918Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"regex"}
+[debug] [2025-09-19T05:42:23.918Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-19T05:42:23.918Z] Field "/hosting/rewrites/0" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[debug] [2025-09-19T05:42:23.918Z] Field "/hosting" in "firebase.json" is possibly invalid: must be array
+[debug] [2025-09-19T05:42:23.918Z] Field "/hosting" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 2.13.0) on port 50001
+[debug] [2025-09-19T05:42:25.169Z] W0919 15:42:25.163776   46262 control.go:68] [/emulator/aichatbot 7acd] connector "example" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+sources: example/queries.gql [696B] 
+I0919 15:42:25.165966   46262 control.go:94] [/emulator/aichatbot 7acd] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W0919 15:42:25.163776   46262 control.go:68] [/emulator/aichatbot 7acd] connector \"example\" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nsources: example/queries.gql [696B] \nI0919 15:42:25.165966   46262 control.go:94] [/emulator/aichatbot 7acd] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-19T05:42:25.170Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-09-19T05:42:25.170Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-09-19T05:42:25.170Z] Starting Data Connect Emulator with command {"binary":"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.13.0","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/Users/hanzmendez/aichatbot/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.13.0\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/Users/hanzmendez/aichatbot/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2025-09-19T05:42:25.403Z] I0919 15:42:25.393094   46266 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0919 15:42:25.393094   46266 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2025-09-19T05:42:25.541Z] W0919 15:42:25.514364   46266 control.go:68] [/emulator/aichatbot a506] connector "example" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+sources: example/queries.gql [696B] 
+I0919 15:42:25.514741   46266 control.go:94] [/emulator/aichatbot a506] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+E0919 15:42:25.517125   46266 load.go:73] Could not load sources: 
+Errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+Warnings: schema/schema.gql:46:6: MISSING_JOIN_TABLE_KEY: On MovieListEntry: This table looks like a join table, but it is missing the composite primary key definition.
+I0919 15:42:25.523775   46266 collector.go:107] schema extensions wrote into "/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema"
+Generated sources: prelude.gql [73251B] main/input.gql [58158B] main/relation.gql [29110B] main/query.gql [7567B] main/mutation.gql [20380B] main/implicit.gql [3462B] 
+I0919 15:42:25.524376   46266 load.go:74] Finished reloading
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W0919 15:42:25.514364   46266 control.go:68] [/emulator/aichatbot a506] connector \"example\" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nsources: example/queries.gql [696B] \nI0919 15:42:25.514741   46266 control.go:94] [/emulator/aichatbot a506] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \nE0919 15:42:25.517125   46266 load.go:73] Could not load sources: \nErrors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nWarnings: schema/schema.gql:46:6: MISSING_JOIN_TABLE_KEY: On MovieListEntry: This table looks like a join table, but it is missing the composite primary key definition.\nI0919 15:42:25.523775   46266 collector.go:107] schema extensions wrote into \"/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema\"\nGenerated sources: prelude.gql [73251B] main/input.gql [58158B] main/relation.gql [29110B] main/query.gql [7567B] main/mutation.gql [20380B] main/implicit.gql [3462B] \nI0919 15:42:25.524376   46266 load.go:74] Finished reloading\n"}}
+[debug] [2025-09-19T05:42:25.557Z] I0919 15:42:25.542869   46266 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0919 15:42:25.542869   46266 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[debug] [2025-09-19T05:42:25.686Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-19T05:42:25.687Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[error] [Firebase Plugin] error:  {}
+[info] [Firebase Plugin] Stopping Data Connect toolkit
+[warn] ⚠  Data Connect Emulator has exited upon receiving signal: SIGINT 
+[debug] [2025-09-19T05:46:48.086Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2025-09-19T05:46:51.909Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2025-09-19T05:46:51.909Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-19T05:46:51.909Z] > authorizing via signed-in user (eatskatestoke@gmail.com)
+[debug] [2025-09-19T05:46:51.911Z] Checked if tokens are valid: true, expires at: 1758264134278
+[debug] [2025-09-19T05:46:51.911Z] Checked if tokens are valid: true, expires at: 1758264134278
+[debug] [2025-09-19T05:46:51.911Z] [Firebase Plugin] User found:  eatskatestoke@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2025-09-19T05:46:51.911Z] Checked if tokens are valid: true, expires at: 1758264134278
+[debug] [2025-09-19T05:46:51.912Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2025-09-19T05:46:51.916Z] [Firebase Plugin] VSCode notification server listening on port 40001
+[debug] [2025-09-19T05:46:53.839Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"glob"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0/run" in "firebase.json" has unknown property: {"additionalProperty":"secrets"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"destination"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"function"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"regex"}
+[debug] [2025-09-19T05:46:53.840Z] Object "/hosting/rewrites/0" in "firebase.json" is missing required property: {"missingProperty":"dynamicLinks"}
+[debug] [2025-09-19T05:46:53.840Z] Field "/hosting/rewrites/0" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[debug] [2025-09-19T05:46:53.840Z] Field "/hosting" in "firebase.json" is possibly invalid: must be array
+[debug] [2025-09-19T05:46:53.840Z] Field "/hosting" in "firebase.json" is possibly invalid: must match a schema in anyOf
+[info] [Firebase Plugin] Starting Data Connect toolkit (version 2.13.0) on port 50001
+[debug] [2025-09-19T05:46:54.151Z] W0919 15:46:54.146679   46939 control.go:68] [/emulator/aichatbot a1af] connector "example" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+sources: example/queries.gql [696B] 
+I0919 15:46:54.148499   46939 control.go:94] [/emulator/aichatbot a1af] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W0919 15:46:54.146679   46939 control.go:68] [/emulator/aichatbot a1af] connector \"example\" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nsources: example/queries.gql [696B] \nI0919 15:46:54.148499   46939 control.go:94] [/emulator/aichatbot a1af] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \n"}}
+[debug] [2025-09-19T05:46:54.152Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-09-19T05:46:54.152Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-09-19T05:46:54.152Z] Starting Data Connect Emulator with command {"binary":"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.13.0","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=/Users/hanzmendez/aichatbot/dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting Data Connect Emulator with command {\"binary\":\"/Users/hanzmendez/.cache/firebase/emulators/dataconnect-emulator-2.13.0\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=/Users/hanzmendez/aichatbot/dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: Data Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"Data Connect Emulator logging to dataconnect-debug.log"}}
+[debug] [2025-09-19T05:46:54.355Z] I0919 15:46:54.339352   46940 load.go:31] Reloading schema and connectors...
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I0919 15:46:54.339352   46940 load.go:31] Reloading schema and connectors...\n"}}
+[debug] [2025-09-19T05:46:54.469Z] W0919 15:46:54.435153   46940 control.go:68] [/emulator/aichatbot bb45] connector "example" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+sources: example/queries.gql [696B] 
+I0919 15:46:54.435666   46940 control.go:94] [/emulator/aichatbot bb45] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+E0919 15:46:54.438125   46940 load.go:73] Could not load sources: 
+Errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data
+
+Warnings: schema/schema.gql:46:6: MISSING_JOIN_TABLE_KEY: On MovieListEntry: This table looks like a join table, but it is missing the composite primary key definition.
+I0919 15:46:54.439956   46940 collector.go:107] schema extensions wrote into "/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema"
+Generated sources: main/mutation.gql [20380B] main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29110B] main/query.gql [7567B] prelude.gql [73251B] 
+I0919 15:46:54.440462   46940 load.go:74] Finished reloading
+I0919 15:46:54.450936   46940 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"W0919 15:46:54.435153   46940 control.go:68] [/emulator/aichatbot bb45] connector \"example\" has errors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nsources: example/queries.gql [696B] \nI0919 15:46:54.435666   46940 control.go:94] [/emulator/aichatbot bb45] UpdateResources(): done\nSchema: sources: schema/schema.gql [800B] \nConnector \"example\": sources: example/queries.gql [696B] \nE0919 15:46:54.438125   46940 load.go:73] Could not load sources: \nErrors: example/queries.gql:2:3: mutation.CreateMovieList.movieList_insert (data: MovieList_Data): column createdAt is required but is missing in data\n\nWarnings: schema/schema.gql:46:6: MISSING_JOIN_TABLE_KEY: On MovieListEntry: This table looks like a join table, but it is missing the composite primary key definition.\nI0919 15:46:54.439956   46940 collector.go:107] schema extensions wrote into \"/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema\"\nGenerated sources: main/mutation.gql [20380B] main/implicit.gql [3462B] main/input.gql [58158B] main/relation.gql [29110B] main/query.gql [7567B] prelude.gql [73251B] \nI0919 15:46:54.440462   46940 load.go:74] Finished reloading\nI0919 15:46:54.450936   46940 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[error] [Firebase Plugin] error:  {}
+[debug] [2025-09-19T05:46:54.816Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-19T05:46:54.816Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]

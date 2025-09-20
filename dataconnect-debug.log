@@ -1,0 +1,32 @@
+I0902 10:41:28.994340   57185 load.go:31] Reloading schema and connectors...
+I0902 10:41:29.108539   57185 control.go:94] [/emulator/aichatbot 3a76] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 
+I0902 10:41:29.157795   57185 codegen.go:82] [connector "example" javascriptSdk] Generating sources into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+I0902 10:41:29.178360   57185 collector.go:107] schema extensions wrote into "/Users/hanzmendez/aichatbot/dataconnect/.dataconnect/schema"
+Generated sources: main/input.gql [58158B] main/relation.gql [29104B] main/query.gql [7567B] main/mutation.gql [20380B] prelude.gql [73251B] main/implicit.gql [3462B] 
+I0902 10:41:29.179986   57185 collector.go:107] connector "example" javascriptSdk wrote into "/Users/hanzmendez/aichatbot/web-app/src/dataconnect-generated"
+Generated sources: react/index.d.ts [1981B] react/package.json [460B] react/esm/package.json [17B] index.cjs.js [2002B] react/index.cjs.js [1693B] react/esm/index.esm.js [1594B] react/README.md [26998B] index.d.ts [3735B] esm/index.esm.js [1705B] esm/package.json [17B] package.json [863B] README.md [19839B] 
+I0902 10:41:29.183591   57185 installsdk.go:55] Package @dataconnect/generated is already installed. Skipping installation
+I0902 10:41:29.183685   57185 load.go:109] Finished reloading
+I0902 10:41:29.187613   57185 dev.go:102] Listening on address (HTTP + gRPC): 127.0.0.1:9399
+I0902 10:41:29.188711   57185 dev.go:102] Listening on address (HTTP + gRPC): [::1]:9399
+I0902 10:41:32.305763   57185 migrate.go:24] Running migration SQL:
+Step 1: CREATE EXTENSION IF NOT EXISTS "uuid-ossp"
+Step 2: CREATE TABLE "public"."user" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "created_at" timestamptz NOT NULL, "display_name" text NOT NULL, "email" text NULL, "photo_url" text NULL, PRIMARY KEY ("id"))
+Step 3: CREATE TABLE "public"."movie_list" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "user_id" uuid NOT NULL, "created_at" timestamptz NOT NULL, "description" text NULL, "is_public" boolean NOT NULL, "name" text NOT NULL, "updated_at" timestamptz NOT NULL, PRIMARY KEY ("id"), CONSTRAINT "movie_list_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "public"."user" ("id") ON DELETE CASCADE)
+Step 4: CREATE INDEX "movie_list_userId_idx" ON "public"."movie_list" ("user_id")
+Step 5: CREATE TABLE "public"."movie" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "created_at" timestamptz NOT NULL, "genres" text[] NULL, "runtime_minutes" integer NULL, "summary" text NULL, "title" text NOT NULL, "year" integer NOT NULL, PRIMARY KEY ("id"))
+Step 6: CREATE TABLE "public"."movie_list_entry" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "movie_id" uuid NOT NULL, "movie_list_id" uuid NOT NULL, "note" text NULL, "position" integer NOT NULL, PRIMARY KEY ("id"), CONSTRAINT "movie_list_entry_movie_id_fkey" FOREIGN KEY ("movie_id") REFERENCES "public"."movie" ("id") ON DELETE CASCADE, CONSTRAINT "movie_list_entry_movie_list_id_fkey" FOREIGN KEY ("movie_list_id") REFERENCES "public"."movie_list" ("id") ON DELETE CASCADE)
+Step 7: CREATE INDEX "movie_list_entry_movieId_idx" ON "public"."movie_list_entry" ("movie_id")
+Step 8: CREATE INDEX "movie_list_entry_movieListId_idx" ON "public"."movie_list_entry" ("movie_list_id")
+Step 9: CREATE TABLE "public"."watch" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "movie_id" uuid NOT NULL, "user_id" uuid NOT NULL, "created_at" timestamptz NOT NULL, "location" text NULL, "watch_date" date NOT NULL, PRIMARY KEY ("id"), CONSTRAINT "watch_movie_id_fkey" FOREIGN KEY ("movie_id") REFERENCES "public"."movie" ("id") ON DELETE CASCADE, CONSTRAINT "watch_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "public"."user" ("id") ON DELETE CASCADE)
+Step 10: CREATE INDEX "watch_movieId_idx" ON "public"."watch" ("movie_id")
+Step 11: CREATE INDEX "watch_userId_idx" ON "public"."watch" ("user_id")
+Step 12: CREATE TABLE "public"."review" ("id" uuid NOT NULL DEFAULT uuid_generate_v4(), "movie_id" uuid NOT NULL, "user_id" uuid NOT NULL, "watch_id" uuid NOT NULL, "created_at" timestamptz NOT NULL, "is_public" boolean NOT NULL, "rating" integer NOT NULL, "review_text" text NULL, "share_link" text NULL, "updated_at" timestamptz NOT NULL, PRIMARY KEY ("id"), CONSTRAINT "review_movie_id_fkey" FOREIGN KEY ("movie_id") REFERENCES "public"."movie" ("id") ON DELETE CASCADE, CONSTRAINT "review_user_id_fkey" FOREIGN KEY ("user_id") REFERENCES "public"."user" ("id") ON DELETE CASCADE, CONSTRAINT "review_watch_id_fkey" FOREIGN KEY ("watch_id") REFERENCES "public"."watch" ("id") ON DELETE CASCADE)
+Step 13: CREATE INDEX "review_movieId_idx" ON "public"."review" ("movie_id")
+Step 14: CREATE INDEX "review_userId_idx" ON "public"."review" ("user_id")
+Step 15: CREATE INDEX "review_watchId_idx" ON "public"."review" ("watch_id")
+I0902 10:41:32.414706   57185 control.go:94] [/emulator/aichatbot 0e78] UpdateResources(): done
+Schema: sources: schema/schema.gql [800B] 
+Connector "example": sources: example/queries.gql [696B] 

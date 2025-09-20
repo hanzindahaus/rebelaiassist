@@ -1,0 +1,33 @@
+# This file tells Docker which files and directories to ignore when building
+# the container image. This is crucial for keeping the image small, secure,
+# and build times fast.
+
+# Git and version control
+.git
+.gitignore
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environment folders
+venv/
+env/
+
+# Local development environment variables and sensitive credentials.
+# The service account key is for local development ONLY.
+# The deployed Cloud Run service uses its own identity to access Firestore.
+.env
+firebase-service-account.json
+
+# IDE and OS-specific files
+.vscode/
+.idea/
+.DS_Store
+
+# Frontend/Node.js project folder - not needed for the Python backend.
+web-app/
+node_modules/

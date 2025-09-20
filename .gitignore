@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+
+# Firebase service account key
+rebel-service-account.json
