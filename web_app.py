@@ -8,7 +8,10 @@ import database_utils
 
 app = Flask(__name__)
 
-# --- Correct Session Configuration ---
+# --- Session Configuration ---
+# NOTE: 'filesystem' is suitable for development but not for multi-instance
+# production environments (e.g., Cloud Run). For production, use a shared
+# backend like Redis or a database-backed session store.
 app.config["SESSION_PERMANENT"] = False
 app.config["SESSION_TYPE"] = "filesystem"
 Session(app)
@@ -73,7 +76,7 @@ def initialize_chatbot():
         sys.exit(1) # Exit if the key is not found
     
     try:
-        # Initialize the database (this now points to Firestore)
+        # Initialize the connection to the database. This is required for logging and analytics.
         database_utils.init_db()
 
         chatbot = MLGeminiChatbot(api_key=api_key)
@@ -99,7 +102,7 @@ if __name__ == '__main__':
     # This block is for local development only. In production, a WSGI server
     # like Gunicorn will run the 'app' object, which is why initialization is
     # now done at the module level.
-    port = int(os.environ.get("PORT", 8080))
+    port = int(os.environ.get("PORT", 8081)) # Changed port to 8081
     print(f"Starting Flask server for local development on port {port}...")
     print(f"--> Access the web UI at http://127.0.0.1:{port}")
     app.run(debug=True, host='0.0.0.0', port=port)

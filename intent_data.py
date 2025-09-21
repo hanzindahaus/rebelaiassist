@@ -801,16 +801,231 @@ INTENTS_DATA = {
             ]
         },
         {
-            "tag": "return_policy",
+            "tag": "faq_click_and_collect",
+            "patterns": [
+                "How does Click & Collect work?",
+                "Can I pick up my order from a store?",
+                "When will my Click & Collect order be ready?",
+                "What do I need to bring to collect my order?",
+                "How long do I have to pick up my order?",
+                "Can someone else collect my order for me?",
+                "Tell me about click and collect",
+                "in-store pickup"
+            ],
+            "answers": [
+                "With Click & Collect, you can order online and pick up from your local store. We'll email you when it's ready. To collect, bring your ID and order confirmation. You have 21 days to pick it up. Someone else can collect for you if they have the confirmation email and your permission."
+            ],
+            "context": "support",
+            "entities": [
+                "order_id",
+                "location"
+            ]
+        },
+        {
+            "tag": "faq_gift_cards",
+            "patterns": [
+                "Where can I buy a gift card?",
+                "How do I use a gift card online?",
+                "How do I check my gift card balance?",
+                "Do rebel gift cards expire?",
+                "Can I get a refund on a gift card?",
+                "Can I use multiple gift cards on one order?",
+                "What happens if I lose my gift card?",
+                "gift card balance check",
+                "gift card expiry"
+            ],
+            "answers": [
+                "You can buy physical and eGift cards online or in-store. To use one, enter the card number and PIN at checkout. You can check your balance online. Gift cards are valid for 3 years and should be treated like cash, as they cannot be replaced if lost."
+            ],
+            "context": "sales",
+            "entities": [
+                "gift_card_number"
+            ]
+        },
+        {
+            "tag": "faq_stock_availability",
+            "patterns": [
+                "How can I check if an item is in stock at a store?",
+                "Is this product available near me?",
+                "The website says out of stock, will you get more?",
+                "How to check stock availability",
+                "in-stock checker",
+                "What if an item is out of stock online?"
+            ],
+            "answers": [
+                "On the product page, you can check stock levels for your local stores. If an item is out of stock online, you can use the 'Find in Store' feature. We can't always guarantee when an item will be restocked."
+            ],
+            "context": "sales",
+            "entities": [
+                "product_name",
+                "location"
+            ]
+        },
+        {
+            "tag": "faq_product_recalls",
+            "patterns": [
+                "What happens if a product I bought is recalled?",
+                "How do I find out about product recalls?",
+                "Where is the list of recalled products?",
+                "product recall information",
+                "safety recall"
+            ],
+            "answers": [
+                "For information on current and past product recalls, please visit the 'Product Recalls' page on our website. If you have purchased a recalled item, please follow the instructions provided there."
+            ],
+            "context": "support",
+            "entities": [
+                "product_name"
+            ]
+        },
+        {
+            "tag": "return_policy_general",
             "patterns": [
                 "How do I return an item?",
                 "What is your return policy?",
                 "I want to make a return",
                 "Can I return my shoes?",
-                "I need to return something I bought"
+                "I need to return something I bought",
+                "Tell me about returns",
+                "General returns information"
             ],
             "answers": [
-                "To return an item, you'll generally need **proof of purchase** and the item must be in its **original, unworn condition** with all packaging. To get started, can you tell me if you bought it in-store or online?"
+                "You can return items within 30 days for a change of mind, or if an item is faulty. Most items can be returned in-store, or online orders can be posted back. To give you the right information, could you tell me if your return is for a faulty item or a change of mind?"
+            ],
+            "context": "support",
+            "entities": [
+                "order_id"
+            ]
+        },
+        {
+            "tag": "faq_returns_policy_change_of_mind",
+            "patterns": [
+                "What is the return policy for change of mind?",
+                "I bought the wrong size, can I return it?",
+                "How long do I have to return an item if I change my mind?",
+                "Can I return something if I just don't want it anymore?",
+                "change of mind returns",
+                "return policy for unwanted items",
+                "30 day return policy"
+            ],
+            "answers": [
+                "For a change of mind return, you have 30 days from the date of purchase. The product must be unworn, unwashed, and in its original condition and packaging with all tags and seals intact. You'll need to provide proof of purchase, like a receipt or bank statement. Please note that shipping fees for change of mind returns are non-refundable."
+            ],
+            "context": "support",
+            "entities": [
+                "product_name",
+                "order_id"
+            ]
+        },
+        {
+            "tag": "faq_returns_policy_faulty_items",
+            "patterns": [
+                "My item is broken, can I return it?",
+                "What do I do if I receive a faulty product?",
+                "The product I bought is defective.",
+                "How do I return a faulty item?",
+                "warranty claim",
+                "return a broken product",
+                "My item is damaged",
+                "I was sent the wrong thing"
+            ],
+            "answers": [
+                "In accordance with Australian Consumer Law, if a product is faulty, damaged, or incorrect, we will offer a refund, exchange, or repair. For a major failure, you are entitled to a replacement or refund. For other failures, we will repair or replace the item. Please bring it in-store or contact our Customer Care team for an assessment. Misuse or substantial modification of a product may affect your claim."
+            ],
+            "context": "support",
+            "entities": [
+                "product_name",
+                "order_id"
+            ]
+        },
+        {
+            "tag": "faq_returns_policy_exceptions",
+            "patterns": [
+                "What items cannot be returned?",
+                "Can I return underwear or swimwear?",
+                "Can I return a custom-made item?",
+                "Are there any exceptions to the return policy?",
+                "non-returnable items",
+                "Can I return a gift card?",
+                "Can I return socks or water bottles?",
+                "Can I return something that was installed?"
+            ],
+            "answers": [
+                "For a change of mind, we cannot accept returns on certain items. This includes tailor-made orders, underwear, thermals, socks, water bottles, food/health products, gift cards, and items that have been professionally installed. This does not affect your rights for faulty items."
+            ],
+            "context": "support",
+            "entities": [
+                "product_name"
+            ]
+        },
+        {
+            "tag": "faq_returns_how_to",
+            "patterns": [
+                "How do I actually return something?",
+                "What is the process for a return?",
+                "Can I return an online order in-store?",
+                "How do I mail back a return?",
+                "What are the ways to return an item?",
+                "How to return or exchange"
+            ],
+            "answers": [
+                "You can return or exchange most items at any rebel store, even if purchased online (some 'Online Only' products are excluded). For online orders, you can also return items by post, but exchanges are not available via post. A shipping fee may apply for returns."
+            ],
+            "context": "support",
+            "entities": [
+                "product_name",
+                "order_id"
+            ]
+        },
+        {
+            "tag": "faq_returns_bulky_items",
+            "patterns": [
+                "How do I return a large item like a treadmill?",
+                "What's the process for returning a home gym?",
+                "Can I return a bulky item?",
+                "I need to return an exercise bike",
+                "returning bulky items"
+            ],
+            "answers": [
+                "For bulky products like treadmills, exercise bikes, and home gyms, please contact our Customer Care Centre before attempting a return. They will help assess the item and advise on the correct process, which may include an on-site inspection."
+            ],
+            "context": "support",
+            "entities": [
+                "product_name"
+            ]
+        },
+        {
+            "tag": "faq_returns_refund_process",
+            "patterns": [
+                "How do I get my money back?",
+                "How long does a refund take?",
+                "Will I get my delivery fee back?",
+                "What happens to my loyalty points if I get a refund?",
+                "How are refunds processed?",
+                "Receiving a refund"
+            ],
+            "answers": [
+                "Refunds are processed to your original payment method, or a new gift card if you paid with one. It typically takes up to 7 days after we receive the returned product. For change of mind returns, delivery charges are non-refundable, and any rebel Active credits earned may be reversed."
+            ],
+            "context": "support",
+            "entities": [
+                "order_id"
+            ]
+        },
+        {
+            "tag": "faq_returns_proof_of_purchase",
+            "patterns": [
+                "What proof of purchase do I need?",
+                "Do I need a receipt to return something?",
+                "I lost my receipt, can I still make a return?",
+                "What if I don't have a receipt?"
+            ],
+            "answers": [
+                "Yes, we require proof of purchase for any return or exchange. This can be a receipt, but we can also accept an extract of a bank statement or your transaction history to find the purchase in our system."
+            ],
+            "context": "support",
+            "entities": [
+                "order_id"
             ]
         },
         {

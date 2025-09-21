@@ -1,4 +1,3 @@
-# rebelaiassist
 # AI-Powered Chatbot with Intelligent Retraining
 
 This project is a sophisticated, Flask-based chatbot application that leverages Google's Gemini Pro for conversational AI and a local Scikit-learn model for intent classification. It features a complete CI/CD pipeline for automated deployment to Google Cloud Run and an intelligent retraining mechanism using Firestore and Gemini to continuously improve from user interactions.

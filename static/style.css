@@ -1,0 +1,118 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5; /* Light grey background */
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.chat-container {
+    width: 90%;
+    max-width: 800px;
+    height: 80vh;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+.chat-header {
+    background: #212529; /* Rebel Black */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.chat-header h1 { font-size: 24px; margin-bottom: 5px; }
+.chat-header p { font-size: 14px; opacity: 0.9; }
+.chat-messages {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: #f8f9fa;
+}
+.message {
+    margin: 15px 0;
+    display: flex;
+    align-items: flex-start;
+}
+.message.user { justify-content: flex-end; }
+.message.bot { justify-content: flex-start; }
+.message-content {
+    max-width: 70%;
+    padding: 12px 16px;
+    border-radius: 18px;
+    word-wrap: break-word;
+}
+.message.user .message-content {
+    background: #e4002b; /* Rebel Red */
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+.message.bot .message-content {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-bottom-left-radius: 4px;
+}
+.message-meta {
+    font-size: 11px;
+    color: #666;
+    margin-top: 4px;
+    padding: 0 16px;
+}
+.typing-indicator {
+    display: none;
+    margin: 15px 0;
+    padding: 12px 16px;
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 18px;
+    max-width: 70px;
+}
+.typing-dots {
+    display: flex;
+    align-items: center;
+}
+.typing-dots span {
+    height: 8px;
+    width: 8px;
+    background: #999;
+    border-radius: 50%;
+    margin: 0 2px;
+    animation: typing 1.4s infinite ease-in-out;
+}
+.typing-dots span:nth-child(1) { animation-delay: -0.32s; }
+.typing-dots span:nth-child(2) { animation-delay: -0.16s; }
+@keyframes typing {
+    0%, 80%, 100% { transform: scale(0.8); opacity: 0.5; }
+    40% { transform: scale(1); opacity: 1; }
+}
+.chat-input-container {
+    padding: 20px;
+    background: white;
+    border-top: 1px solid #e0e0e0;
+}
+.chat-input-wrapper {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.chat-input {
+    flex: 1;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 25px;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+.chat-input:focus {
+    border-color: #e4002b; /* Rebel Red on focus */
+}
+.send-button {
+    width: 50px;
+    height: 50px;
+    border: none;
+    background: #e4002b; /* Rebel Red */
+    color: white;

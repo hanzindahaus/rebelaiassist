@@ -1,6 +1,6 @@
 # Use an official Python runtime as a parent image.
-# Using a specific version like 3.9 ensures consistency.
-FROM python:3.9-slim
+# Using a specific, modern version ensures consistency and performance.
+FROM python:3.12-slim
 
 # Set environment variables to improve Python's performance in a container.
 # 1. Prevents Python from writing pyc files to disc.

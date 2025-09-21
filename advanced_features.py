@@ -4,6 +4,7 @@ from sklearn.cluster import KMeans
 from sklearn.metrics.pairwise import cosine_similarity
 from collections import defaultdict, Counter
 from datetime import datetime, timedelta
+import re
 import pandas as pd
 
 class AdvancedMLFeatures:
@@ -13,6 +14,10 @@ class AdvancedMLFeatures:
         self.conversation_clusters = None
         self.user_embeddings = {}
         self.topic_model = None
+        # NOTE: Most methods in this class beyond entity extraction (e.g.,
+        # conversation flow, clustering, intent prediction) are placeholders
+        # for potential future features and are not currently integrated into
+        # the main chatbot response loop.
         
     def advanced_entity_extraction(self, text):
         """Extract entities using spaCy NER"""
@@ -63,8 +68,8 @@ class AdvancedMLFeatures:
         if emails:
             entities['email'] = emails
         
-        # Phone pattern
-        phone_pattern = r'\b\d{3}[-.]?\d{3}[-.]?\d{4}\b'
+        # Australian Phone Number Pattern (landline, mobile, 13/1300/1800 numbers)
+        phone_pattern = r'\b(?:\(?0[23478]\)?[- ]?)?\d{4}[- ]?\d{4}\b|\b1[38]00[- ]?\d{3}[- ]?\d{3}\b|\b04\d{2}[- ]?\d{3}[- ]?\d{3}\b'
         phones = re.findall(phone_pattern, text)
         if phones:
             entities['phone'] = phones
